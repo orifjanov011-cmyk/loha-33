@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f4f7ff;
+}
+
+header {
+    padding: 30px;
+    color: white;
+    background: #2a56c6;
+}
+
+header p {
+    font-size: 32px;
+}
+
+h2 {
+    color: #10255c;
+}
+
+table {
+    width: 90%;
+    max-width: 500px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    color: white;
+    background: #2a56c6;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
